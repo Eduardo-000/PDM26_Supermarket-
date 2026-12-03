@@ -1,0 +1,2 @@
+package upca.example.lidil.models
+data class Product(var id:String="", var name:String="", var category:String="", var quantity:Int=0, var minQuantity:Int=5, var price:Double=0.0, var expiryDate:String="", var imageName:String="")
